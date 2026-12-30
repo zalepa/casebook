@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Casebook</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="library.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <h1>Casebook</h1>
+      <button id="open-tab" hidden>Open in tab</button>
+      <button id="import">Import</button>
+      <button id="export">Export</button>
+    </div>
+    <div class="bar">
+      <input id="search" type="search" placeholder="Search cases, notes and topics" aria-label="Search cases, notes and topics">
+      <button id="new-topic" class="primary">New topic</button>
+    </div>
+  </header>
+  <main id="outline"></main>
+  <input id="file" type="file" accept=".json,application/json" hidden>
+
+  <dialog id="topic-dialog">
+    <form method="dialog">
+      <h2 id="topic-heading"></h2>
+      <label>Name <input id="topic-name" maxlength="120" required autocomplete="off"></label>
+      <label>Inside <select id="topic-parent"></select></label>
+      <p id="topic-error" class="error" role="alert"></p>
+      <div class="actions">
+        <button type="button" value="cancel" data-close>Cancel</button>
+        <button id="topic-save" class="primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="delete-dialog">
+    <form method="dialog">
+      <h2 id="delete-heading"></h2>
+      <p id="delete-text"></p>
+      <div class="actions">
+        <button type="button" data-close>Cancel</button>
+        <button value="delete" class="danger">Delete topic</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" hidden><span></span><button hidden>Undo</button></div>
+
+  <script src="core.js"></script>
+  <script src="picker.js"></script>
+  <script src="library.js"></script>
+</body>
+</html>

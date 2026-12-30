@@ -1,0 +1,36 @@
+.cbk-btn {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+  font: 13px/18px Arial, Helvetica, sans-serif;
+  color: #1f6f54;
+  white-space: nowrap;
+}
+.cbk-btn::before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 12px;
+  margin-right: 6px;
+  vertical-align: -1px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%, 0 0, 18% 14%, 18% 78%, 50% 55%, 82% 78%, 82% 14%, 18% 14%);
+}
+.cbk-btn.cbk-saved::before { clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%); }
+.cbk-btn.cbk-saved { font-weight: bold; }
+.cbk-btn:hover { text-decoration: underline; }
+.cbk-btn:focus-visible { outline: 2px solid #1f6f54; outline-offset: 2px; border-radius: 2px; }
+.cbk-page {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: #1f6f54;
+  color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .3);
+}
+.cbk-page:hover { background: #185943; text-decoration: none; }
+.cbk-page:focus-visible { border-radius: 20px; }
+@media print { .cbk-btn { display: none; } }
