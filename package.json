@@ -1,9 +1,11 @@
 {
   "name": "scholar-casebook",
+  "author": "George Zalepa",
   "private": true,
   "scripts": {
     "test": "node --test test/core.test.js",
     "test:browser": "node test/browser.js"
   },
-  "devDependencies": { "playwright": "*" }
+  "devDependencies": { "playwright": "*" },
+  "license": "MIT"
 }
